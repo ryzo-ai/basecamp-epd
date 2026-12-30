@@ -1,36 +1,47 @@
-# Basecamp EPD
+<h1 align="center">Basecamp EPD</h1>
 
-> **Less admin for the therapist, without giving up confidentiality.**
+<p align="center"><b>Less admin for the therapist, without giving up confidentiality.</b></p>
+
+<p align="center"><a href="https://ryzo.nl">Website</a> · <a href="https://ryzo.nl/contact">Contact</a> · <a href="https://github.com/ryzo-ai">More from Ryzo</a></p>
+
+<p align="center"><img src="images/session-notes.png" width="900" alt="Four steps: record, transcribe, draft and approve. Transcribing and drafting happen on hardware owned by the practice."></p>
+
+> [!NOTE]
+> The recording feature is built, but will only be used after a privacy assessment.
+
+## About Basecamp EPD
 
 Basecamp EPD is a patient record system (in Dutch: *elektronisch patiëntendossier*, EPD) for a psychology practice. It brings appointments, intake, notes, invoices and a client portal together. Its AI runs on hardware the practice owns.
 
-## From session to notes
+## Features
 
-![Four steps: record, transcribe, draft and approve. Transcribing and drafting happen on hardware owned by the practice.](images/session-notes.png)
+| Feature | What it does |
+|---|---|
+| **Local AI** | Transcribes and drafts notes without sending session content to an external AI company. |
+| **Consent first** | Records nothing without consent. |
+| **Human approval** | Lets AI write a draft, but only a person can approve it. |
+| **Limited storage** | Deletes audio after transcription. |
+| **Appointments and intake** | Handles requests, confirmations and reminders. |
+| **Invoices and payments** | Creates invoices that clients can pay online. |
 
-- **Local AI:** no session content goes to an external AI company.
-- **Consent first:** nothing is recorded without it.
-- **The therapist decides:** AI writes a draft, and only a person can approve it.
-- **Limited storage:** audio is deleted after transcription.
-
-The recording feature is built and will only be used after a privacy assessment.
-
-## From request to payment
+## How it works
 
 ![A client asks for a first call, the therapist confirms, and the system handles the offer, the invoice and online payment.](images/request-to-payment.png)
 
-## What we learned
+## Tech stack
 
-Privacy is a design choice. Decide where the model runs, what you keep and who approves before you start building.
+- [TypeScript](https://www.typescriptlang.org)
+- [Next.js](https://nextjs.org) and [React](https://react.dev)
+- [PostgreSQL](https://www.postgresql.org)
 
-## Built with
+## Security
 
-TypeScript, Next.js, React and PostgreSQL.
+Found a security problem? Please don't open a public issue or pull request. [Contact us](https://ryzo.nl/contact) instead.
 
-*Not affiliated with 37signals or its product Basecamp.*
+## License
 
-## About this repository
+Copyright © 2026 Ryzo. All rights reserved.
 
-This is a showcase: a description and drawings only. The source code is private, and this page contains no customer data.
+This repository describes the product. The source code is private, and no customer data is included.
 
-Copyright © 2026 Ryzo. All rights reserved. No licence is granted to use the text or images.
+Not affiliated with 37signals or its product Basecamp.
